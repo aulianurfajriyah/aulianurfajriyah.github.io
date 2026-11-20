@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sketch2Art Support</title>
+<meta name="description" content="Help and contact for Sketch2Art, the iPhone and iPad app that turns your sketches into AI artwork.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root {
+    --bg: #fbf9ff; --card: #ffffff; --fg: #16151c; --muted: #5b5a66; --line: #e7e4f0;
+    --blue: #2f7bff; --violet: #7b5cff; --magenta: #c23be0;
+    --grad: linear-gradient(90deg, var(--blue), var(--violet) 50%, var(--magenta));
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d0c12; --card: #17161f; --fg: #f4f3f8; --muted: #a9a7b6; --line: #2a2836; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--violet); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  .back { font-size: 15px; color: var(--muted); text-decoration: none; }
+  .hero { display: flex; gap: 20px; align-items: center; margin: 28px 0 8px; }
+  .hero img { width: 96px; height: 96px; border-radius: 22px; flex: none;
+              box-shadow: 0 10px 30px rgba(60, 40, 140, .18); }
+  h1 { font-size: 36px; line-height: 1.1; margin: 0; letter-spacing: -0.5px; }
+  .tag { margin: 6px 0 0; color: var(--muted); }
+  .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 28px 0; }
+  .strip img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; display: block;
+               background: #fff; box-shadow: 0 6px 18px rgba(60, 40, 140, .12); }
+  .contact { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+  .contact strong { display: block; font-size: 19px; margin-bottom: 4px; }
+  .btn { display: inline-block; margin-top: 12px; padding: 10px 18px; border-radius: 999px;
+         background: var(--grad); color: #fff; font-weight: 600; text-decoration: none; }
+  h2 { font-size: 22px; margin: 40px 0 8px; }
+  details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 0; color: var(--muted); }
+  .preview { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 16px; align-items: start; margin-top: 12px; }
+  .preview video { width: 240px; height: 320px; object-fit: cover; border-radius: 18px; background: #000; display: block;
+                   box-shadow: 0 10px 30px rgba(60, 40, 140, .18); }
+  .shots { display: flex; height: 320px; overflow-x: auto; scroll-snap-type: x proximity; border-radius: 18px;
+           box-shadow: 0 10px 30px rgba(60, 40, 140, .14); }
+  .shots { scrollbar-width: none; -ms-overflow-style: none; }
+  .shots::-webkit-scrollbar { display: none; }
+  .shots img { height: 320px; width: 240px; flex: none; scroll-snap-align: start; display: block; }
+  .hint { font-size: 14px; color: var(--muted); margin: 8px 0 28px; text-align: right; }
+  @media (max-width: 600px) {
+    .preview { grid-template-columns: 1fr; }
+    .preview video { margin: 0 auto; }
+  }
+  footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
+  .hero > div { min-width: 0; }
+  h1, .btn { overflow-wrap: anywhere; }
+  .btn { max-width: 100%; }
+  @media (max-width: 360px) {
+    .hero { flex-direction: column; align-items: flex-start; gap: 14px; }
+    h1 { font-size: 26px; }
+    .btn { font-size: 14px; padding: 9px 12px; }
+    .contact { padding: 18px 16px; }
+  }
+  @media (max-width: 520px) {
+    h1 { font-size: 30px; }
+    .hero img { width: 76px; height: 76px; border-radius: 18px; }
+    .strip { grid-template-columns: repeat(3, 1fr); }
+    .strip img:nth-child(n+4) { display: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">← aulianurfajriyah.github.io</a>
+
+  <div class="hero">
+    <img src="icon.png" alt="Sketch2Art app icon">
+    <div>
+      <h1>Sketch2Art <span class="grad">Support</span></h1>
+      <p class="tag">Turn doodles into artwork — for iPhone and iPad.</p>
+    </div>
+  </div>
+
+  <div class="strip" aria-label="Example sketch and artworks made with Sketch2Art">
+    <img src="sketch-cat.jpg" alt="A simple pencil sketch of a cat">
+    <img src="art-cat.jpg" alt="The cat sketch turned into an oil painting">
+    <img src="art-castle.jpg" alt="Anime-style castle on a floating island">
+    <img src="art-rocket.jpg" alt="Digital art of a rocket launching into a galaxy">
+    <img src="art-cottage.jpg" alt="Watercolor-style cottage in the mountains">
+  </div>
+
+  <h2>See it on iPad</h2>
+  <div class="preview">
+    <video src="preview-ipad.mp4" poster="preview-poster.jpg" autoplay muted loop playsinline controls
+           aria-label="Sketch2Art App Preview on iPad"></video>
+    <div class="shots" aria-label="iPad screenshots, scroll sideways">
+      <img src="ipad-1.jpg" alt="Sketch anything — the drawing canvas with prompt and style settings">
+      <img src="ipad-2.jpg" alt="Watch it become art — sketch next to the generated result">
+      <img src="ipad-3.jpg" alt="Seven styles, from Cinematic to Digital Art">
+      <img src="ipad-4.jpg" alt="Your gallery of sketches and artworks">
+      <img src="ipad-5.jpg" alt="Private on device — no sign-up, no tracking">
+    </div>
+  </div>
+  <p class="hint">Scroll the screenshots sideways →</p>
+
+  <div class="contact">
+    <strong>Need help?</strong>
+    Email us and we'll get back to you, usually within a few days. Please include your device model and iOS version if something isn't working.
+    <br><a class="btn" href="mailto:septokt25@gmail.com?subject=Sketch2Art%20support">Send Email</a>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>How do I create artwork?</summary>
+    <p>Draw on the canvas, type a short description in Art Settings, pick a style and tap <strong>Generate</strong>. On iPad, Art Settings is the right-hand sidebar. On iPhone, tap the sliders button in the toolbar.</p>
+  </details>
+
+  <details>
+    <summary>Generation failed or is taking a long time</summary>
+    <p>Pollinations AI is a free service. It allows about one image every 45 seconds per network and can be busy at peak times. Wait a moment and tap <strong>Try Again</strong>, and check your internet connection. Generation usually takes 5–30 seconds.</p>
+  </details>
+
+  <details>
+    <summary>Why doesn't the result match my drawing exactly?</summary>
+    <p>The AI creates the image mostly from your description and chosen style, so the text matters most. Describe the main subject, where it is and the colors you want for closer results.</p>
+  </details>
+
+  <details>
+    <summary>Which styles are there?</summary>
+    <p>Cinematic, Photorealistic, Anime, Cartoon, Watercolor, Oil Painting and Digital Art.</p>
+  </details>
+
+  <details>
+    <summary>I don't see the Apple Intelligence option</summary>
+    <p>It needs a device and region where Apple Intelligence is available, with Apple Intelligence turned on in Settings.</p>
+  </details>
+
+  <details>
+    <summary>Can I draw with my finger?</summary>
+    <p>Yes. Finger drawing is on by default. Tap the hand icon in the toolbar to switch to Apple Pencil only.</p>
+  </details>
+
+  <details>
+    <summary>Save to Photos isn't working</summary>
+    <p>Go to Settings → Privacy &amp; Security → Photos → Sketch2Art and allow "Add Photos Only".</p>
+  </details>
+
+  <details>
+    <summary>I got an inappropriate image</summary>
+    <p>Open the result, tap <strong>⋯</strong> → <strong>Report &amp; Remove</strong>. The image is deleted and a prefilled report email opens so you can send it to us. A content filter is always on, but AI results can't be perfect.</p>
+  </details>
+
+  <details>
+    <summary>Where is my artwork stored? Is it backed up?</summary>
+    <p>Everything is stored only on your device and is included in your normal iPhone or iPad backup. Deleting the app deletes your gallery, so save favorites to Photos first.</p>
+  </details>
+
+  <h2>Privacy</h2>
+  <p>No account, no ads, no tracking. Your drawings stay on your device. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <footer>© 2026 Aulia Nur Fajriyah · Sketch2Art</footer>
+</main>
+</body>
+</html>
