@@ -85,8 +85,6 @@ export default function FeedbackPage() {
       </div>
 
       {/* Ambient backgrounds */}
-      <div className="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-primary/10 rounded-full blur-[100px] -z-10" />
-      <div className="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-purple-500/10 rounded-full blur-[100px] -z-10" />
 
       <div className="max-w-2xl mx-auto w-full space-y-8 relative z-10 flex-grow flex flex-col justify-center">
         <Button
@@ -101,16 +99,16 @@ export default function FeedbackPage() {
         </Button>
 
         {submitted ? (
-          <Card className="glass-card border-primary/20 animate-fade-in-up">
+          <Card className="rounded-2xl border-border bg-card shadow-none animate-fade-in-up">
             <CardHeader className="text-center py-16">
-              <div className="mx-auto w-20 h-20 bg-gradient-to-br from-primary to-purple-600 rounded-full flex items-center justify-center mb-6 shadow-xl shadow-primary/30">
-                <Star className="w-10 h-10 text-white fill-white animate-pulse" />
+              <div className="mx-auto w-20 h-20 bg-violet rounded-full flex items-center justify-center mb-6">
+                <Star className="w-10 h-10 text-white fill-white" />
               </div>
-              <CardTitle className="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-purple-600 mb-2">
+              <CardTitle className="font-display text-5xl font-normal mb-2">
                 Thank You!
               </CardTitle>
               <CardDescription className="text-lg text-muted-foreground max-w-sm mx-auto">
-                Your feedback means the world to me. I'll read it carefully to
+                Your feedback means the world to me. I&apos;ll read it carefully to
                 improve my work.
               </CardDescription>
             </CardHeader>
@@ -123,10 +121,10 @@ export default function FeedbackPage() {
             </CardContent>
           </Card>
         ) : (
-          <Card className="glass-card overflow-hidden animate-fade-in-up">
-            <div className="h-2 bg-gradient-to-r from-primary via-purple-500 to-pink-500" />
+          <Card className="rounded-2xl border-border bg-card shadow-none overflow-hidden animate-fade-in-up">
+            <div className="h-1.5 bg-violet" />
             <CardHeader className="pb-8">
-              <CardTitle className="text-3xl font-bold text-center">
+              <CardTitle className="font-display text-4xl font-normal text-center">
                 Performance Feedback
               </CardTitle>
               <CardDescription className="text-center text-lg">
@@ -208,7 +206,7 @@ export default function FeedbackPage() {
                                 className={cn(
                                   "p-2 transition-all hover:scale-125 focus:outline-none",
                                   star <= ratingValue
-                                    ? "text-yellow-400 drop-shadow-md"
+                                    ? "text-pop"
                                     : "text-muted-foreground/20"
                                 )}
                                 onClick={() => {
@@ -238,7 +236,7 @@ export default function FeedbackPage() {
                       render={({ field }) => (
                         <FormItem>
                           <FormLabel className="flex items-center gap-2">
-                            <span className="w-2 h-2 rounded-full bg-green-500" />{" "}
+                            <span className="w-2 h-2 rounded-full bg-violet" />{" "}
                             What am I doing well?
                           </FormLabel>
                           <FormControl>
@@ -259,7 +257,7 @@ export default function FeedbackPage() {
                       render={({ field }) => (
                         <FormItem>
                           <FormLabel className="flex items-center gap-2">
-                            <span className="w-2 h-2 rounded-full bg-orange-500" />{" "}
+                            <span className="w-2 h-2 rounded-full bg-pop" />{" "}
                             What can I improve?
                           </FormLabel>
                           <FormControl>

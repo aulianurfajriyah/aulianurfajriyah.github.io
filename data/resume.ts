@@ -24,11 +24,26 @@ export const resume = {
   ],
   experience: [
     {
-      company: "GeoAIT Team Teknik Geodesi FT UGM",
-      role: "IT Engineer",
-      period: "Nov 2024 - Present",
+      company: "Apple Developer Academy @ UC, Jakarta",
+      role: "Learner",
+      period: "Mar 2026 - Present",
       description:
-        "My Team and I build a Digital Twin App Web based as a Geographic Information System (GIS). Collaborating with Geographic Specialist and Lecturer developing digital twin for local area in Surabaya. I handled back-end side to manage database. We used mongoDB as a data storage. It’s an easy way to connect the API with Next.js App. Here, we developed digital twins for the cities of Surabaya, Jakarta, Bontang, and several others, incorporating many simulation and analytics features. We also built a digital twin for the Faculty of Engineering with advanced integration using IoT and AI for speed detection, rainfall recording, water level monitoring, wind speed and direction measurement, and energy consumption monitoring. During this stage, I learned a lot about website development while managing a team to produce an optimized and secure platform.",
+        "A learner at the Apple Developer Academy @ UC in Jakarta, learning to solve problems as a developer with Apple technology: SwiftUI, MapKit, CloudKit, ARKit and CoreLocation, while connecting with awesome people.\n\nSo far I have built Sketch2Art, an app that turns doodles into artwork, and led GeoWise, a mine reclamation planner, as project manager. Along the way I have learned to design for iPhone and iPad from the start, to work in short challenge cycles with designers and developers, and to lead a team from an idea to a working product.",
+    },
+    {
+      company: "Geo AI Twinverse",
+      role: "Senior IT Engineer",
+      // Start date assumed (right after the junior contract ended); not on LinkedIn yet.
+      period: "Jan 2026 - Present",
+      description:
+        "Continuing with Geo AI Twinverse remotely as Senior IT Engineer, working on national-scale geospatial and digital twin platforms with the Geodetic Engineering team at Universitas Gadjah Mada: NARAGA, Peat Rewetting (337 KHG), OIKN and Kota Tua.\n\nWorking remotely across several projects at once taught me to communicate clearly in writing, plan my own work, and switch between roles: senior developer on NARAGA's multi-service platform, fullstack on the peat rewetting database and API, and frontend engineer on OIKN's 3D map and simulations.",
+    },
+    {
+      company: "Geo AI Twinverse",
+      role: "Junior IT Engineer",
+      period: "Nov 2024 - Dec 2025",
+      description:
+        "My senior and I built a web-based Digital Twin app as a Geographic Information System (GIS), collaborating with geographic specialists and lecturers on a digital twin for Surabaya. I handled the back end and database, using MongoDB connected to a Next.js app. We developed digital twins for Surabaya, Jakarta, Bontang and several other cities, with many simulation and analytics features. We also built a digital twin for the Faculty of Engineering with IoT and AI integration for speed detection, rainfall recording, water level monitoring, wind speed and direction measurement, and energy consumption monitoring. Along the way I learned a lot about web development while managing a team to produce an optimized and secure platform.",
     },
     {
       company: "Freelance",
@@ -90,6 +105,71 @@ export const resume = {
     },
   ],
   projects: [
+    {
+      name: "Sketch2Art",
+      role: "Apple Developer Academy",
+      period: "2026",
+      tags: ["SwiftUI", "iPadOS", "AI"],
+      images: ["/assets/img/projects/sketch2art-1.webp", "/assets/img/projects/sketch2art-2.webp", "/assets/img/projects/sketch2art-3.webp", "/assets/img/projects/sketch2art-4.webp", "/assets/img/projects/sketch2art-5.webp"],
+      description:
+        "An iPhone and iPad app that turns doodles into finished artwork, built at the Apple Developer Academy.\n\nBuilding it taught me SwiftUI from the ground up: designing one interface that adapts between iPhone and iPad, handling drawing input from both a finger and Apple Pencil, and working with an AI image service, including handling slow or failed generations gracefully so the app still feels reliable.",
+    },
+    {
+      name: "GeoWise",
+      role: "Project Manager",
+      org: "Apple Developer Academy",
+      period: "2026",
+      tags: ["GIS", "3D", "Land use"],
+      images: ["/assets/img/projects/geowise-1.webp", "/assets/img/projects/geowise-2.webp", "/assets/img/projects/geowise-3.webp", "/assets/img/projects/geowise-4.webp", "/assets/img/projects/geowise-5.webp"],
+      description:
+        "A planning tool for mine reclamation, built at the Apple Developer Academy, where I was the project manager.\n\nLeading the team taught me how to turn a broad idea into a scoped plan, keep designers and developers moving toward the same goal within a tight timeline, and decide what to build first. Working on a geospatial product also showed me how to explain complex land-use data in a way people can understand.",
+    },
+    {
+      name: "Faculty of Engineering Digital Twin",
+      role: "Frontend Developer",
+      org: "Geo AI Twinverse",
+      period: "2024 – 2025",
+      tags: ["Digital twin", "IoT", "Next.js"],
+      images: ["/assets/img/projects/dt-teknik-1.webp", "/assets/img/projects/dt-teknik-2.webp", "/assets/img/projects/dt-teknik-3.webp", "/assets/img/projects/dt-teknik-4.webp"],
+      description:
+        "A web-based digital twin of the Faculty of Engineering, Universitas Gadjah Mada, with live IoT sensors for rainfall, water level, wind, speed detection and energy use.\n\nAs a frontend developer on the Next.js app, I learned how to connect IoT sensors and devices to the web and bring their readings into the twin, and how to present many live data streams so they stay clear and easy to follow.",
+    },
+    {
+      name: "NARAGA",
+      role: "Senior Software Developer",
+      org: "Geo AI Twinverse",
+      period: "2026",
+      tags: ["GeoAI", "Digital twin", "Cloud"],
+      description:
+        "A national cloud geospatial platform that brings six GeoAI modules together, built with the Geodetic Engineering Department, UGM, together with PT Eroksa Graha Teknika and PT Total Geo Survey.\n\nAs a senior software developer, I learned how to work across a multi-repository system (a web frontend, an API gateway and several AI services), keep the shared API contract consistent between teams, and think about architecture and team access at a national scale rather than one app at a time.",
+    },
+    {
+      name: "Peat Rewetting · 337 KHG",
+      role: "Fullstack Developer",
+      org: "Geo AI Twinverse",
+      period: "2026",
+      tags: ["PostGIS", "OGC API", "QGIS"],
+      description:
+        "The spatial database and API behind a peat rewetting application covering 337 peat hydrological units (KHG).\n\nWorking fullstack, from the PostGIS database to the OGC API and the web, I learned how to design spatial data so it can be edited safely from both QGIS and the web, and why audit trails and versioning matter when many people change the same map.",
+    },
+    {
+      name: "OIKN",
+      role: "Frontend Engineer",
+      org: "Geo AI Twinverse",
+      period: "2026",
+      tags: ["Digital twin", "Cesium", "Simulation"],
+      description:
+        "A digital twin for Ibu Kota Nusantara, with 2D and 2.5D maps, a 3D Cesium globe and simulations such as flooding, fire spread and building shadows.\n\nAs a frontend engineer, I learned how to build heavy 3D and map interfaces that still feel smooth, and how to design simulation tools so people can read the results at a glance.",
+    },
+    {
+      name: "Kota Tua 3D Viewer",
+      role: "Software Developer",
+      org: "Geo AI Twinverse",
+      period: "2026",
+      tags: ["Cesium", "Next.js", "Heritage"],
+      description:
+        "A 3D heritage viewer for Kota Tua, Jakarta's old town, built with Next.js and CesiumJS.\n\nAs a software developer on it, I learned how to bring 3D heritage models into the browser and make a historic area easy to explore on the web.",
+    },
     {
       name: "SkinTrack",
       role: "Software Developer",
